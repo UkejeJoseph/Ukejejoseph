@@ -47,7 +47,7 @@ Drives technical direction through architectural reviews, reusable platform comp
 
 ### Senior Backend & Full-Stack Engineer
 
-**Fintech · Payments · Distributed Systems · 6+ Years**
+**Fintech · Payments · Distributed Systems ·  Years**
 
 I build backend systems that remain correct under concurrency, recover cleanly from failure, and scale across payment, banking, and enterprise workflows. My core work spans Java/Spring Boot, Node.js/NestJS, PostgreSQL, Kafka, Redis, Docker, Kubernetes, and cloud platforms.
 
